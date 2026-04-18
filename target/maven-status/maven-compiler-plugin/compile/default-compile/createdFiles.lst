@@ -1,0 +1,5 @@
+com\universidad\patrones\biblioteca\repository\LibroRepository.class
+com\universidad\patrones\biblioteca\BibliotecaApplication.class
+com\universidad\patrones\biblioteca\service\LibroService.class
+com\universidad\patrones\biblioteca\controller\LibroController.class
+com\universidad\patrones\biblioteca\model\Libro.class
